@@ -1,4 +1,4 @@
-The routing syntax I'm spiking in #1 puts the resource at the top level (as opposed to the request method) and ties it to one specific url:
+The routing syntax I'm spiking in [#1](https://github.com/blaix/wren/pull/1) puts the resource at the top level (as opposed to the request method) and ties it to one specific url:
 
 ```ruby
 resource "articles", at: "/articles" do
