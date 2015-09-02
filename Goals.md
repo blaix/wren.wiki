@@ -14,3 +14,5 @@
 - Be smart about HTTP. Resources are at the top level of the router, not routes or request methods.
   See [wiki page on HTTP and REST](https://github.com/blaix/wren/wiki/HTTP-and-REST).
 - Don't make the model the god-object at the center of all things.
+
+Also see my original rant that led to me starting wren: https://gist.github.com/blaix/7713531e8a4b3192db0b
