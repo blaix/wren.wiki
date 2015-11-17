@@ -10,7 +10,7 @@ end
 
 This is intentional. I want to think in terms of a resource _and then_ what actions can be performed on that resource. And I want that resource to have one canonical URL. This should make for sensible, restful apis. Imagine getting a nice OPTIONS response with all the methods supported for a resource for free (i.e. entirely handled by the framework based on your routes). It could even provide a nice set of HTML docs using your routes and docstrings from your actions.
 
-But that means you can only have one action per request method per resource. This means the concept of a singular mode instancel and a collection of instances, _and_ forms that act on that model, are all separate resources. For example, in Rails you just say you have an "articles" resource and it creates routes like this:
+But that means you can only have one action per request method per resource. This means the concept of a singular model instance and a collection of instances, _and_ forms that act on that model, are all separate resources. For example, in Rails you just say you have an "articles" resource and it creates routes like this:
 
 ```
 The "articles" resource:
